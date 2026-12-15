@@ -1,10 +1,11 @@
 while (true)
 {
-    Console.Write("Command: ");
+    Console.WriteLine("Hva er din kommando?");
     string? command = Console.ReadLine();
-
-    // TODO: Avslutt med break når command er EXIT eller null.
-    // TODO: Ellers skriv Received: <command>.
+    if (command == "EXIT")
+    {
+        Console.WriteLine("Receiver stopped.");
+        break;
+    }
+    Console.WriteLine($"Received: {command}");
 }
-
-Console.WriteLine("Receiver stopped.");
