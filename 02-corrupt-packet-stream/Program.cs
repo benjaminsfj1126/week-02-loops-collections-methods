@@ -3,8 +3,12 @@ int processedCount = 0;
 
 foreach (string packet in packets)
 {
-    // TODO: Bruk continue for CORRUPT.
-    // TODO: Prosesser resten og øk processedCount.
-}
+    if (packet == "CORRUPT")
+    {
+        continue;
+    }
 
-Console.WriteLine($"Processed packets: {processedCount}");
+    Console.WriteLine($"Processed packets: {packet}");
+    processedCount++;
+}
+    Console.WriteLine($"Processed packets: {processedCount}");
