@@ -8,7 +8,7 @@ foreach (string packet in packets)
         continue;
     }
 
-    Console.WriteLine($"Processed packets: {packet}");
+    Console.WriteLine($"Processed: {packet}");
     processedCount++;
 }
     Console.WriteLine($"Processed packets: {processedCount}");
