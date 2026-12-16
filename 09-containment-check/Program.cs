@@ -1,4 +1,4 @@
-bool accepted = CanContain(10, 6, 4);
+bool accepted = CanContain(10, 0, 10);
 
 if (accepted)
 {
@@ -11,6 +11,9 @@ else
 
 static bool CanContain(int capacity, int occupied, int incoming)
 {
+    return
+    occupied + incoming <= capacity;
+    
     // TODO
-    return false;
+
 }
