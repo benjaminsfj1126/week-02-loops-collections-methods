@@ -11,5 +11,11 @@ int jobNumber = 1;
 
 foreach (string repair in repairs)
 {
-    // TODO: Hopp over kansellerte jobber og nummerer resten.
+    if (repair.Contains("CANCELLED:"))
+    {
+        continue;
+    }
+
+    Console.WriteLine($"Job {jobNumber}: {repair}");
+    jobNumber++;
 }
